@@ -7,7 +7,5 @@ class Command(BaseCommand):
 
     def handle(self, *args, **options):
         from bot import handlers
-        from bot.loader import BOT_TOKEN
-        print(BOT_TOKEN)
-        print("#" * 10 + "Bot ishga tushdi" + "#" * 10)
+        print("#" * 10 + " Bot ishga tushdi " + "#" * 10)
         bot.infinity_polling()

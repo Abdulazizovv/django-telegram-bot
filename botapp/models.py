@@ -6,6 +6,8 @@ class BotUser(models.Model):
     full_name = models.CharField(max_length=512, null=True, blank=True)
     username = models.CharField(max_length=255, null=True, blank=True)
 
+    deleted_at = models.DateTimeField(null=True, blank=True)
+
     created_at = models.DateTimeField(auto_now_add=True)
     updated_at = models.DateTimeField(auto_now=True)
 
